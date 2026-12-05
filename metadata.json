@@ -1,0 +1,6 @@
+{
+  "name": "Meridian BI — Excel, SQL, Power BI & NumPy Analytics Studio",
+  "description": "End-to-end business intelligence workbench combining Excel data cleaning and formulas, interactive Power BI executive dashboards, in-browser SQL analytics, and Python NumPy statistical modeling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
